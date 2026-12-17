@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+
+# Local backup of the original files (not for GitHub)
+_original_backup/
+
+# Unused data (all scripts load Titanic via seaborn)
+data/
+
+# Scratch / duplicate files
+ml/standardScaler.py
+ml/iris.py
+ml/house.py
+ml/revision_titanic.py
+
+# Exercise prompts (in Vietnamese, summarized in README.md)
+foundation/ques_1.md
+foundation/ques_2.md
+ml/mnist_small.md
+ml/revision_ques_1.md
