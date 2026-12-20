@@ -26,10 +26,10 @@ X_train, X_test, y_train, y_test = train_test_split(
 folds = make_stratified_folds(y_train, 5, 42)
 
 param_grid = {
-    "n_estimators": [50, 100],
-    "max_depth": [None, 10],
-    "max_features": ["sqrt", "log2"],
-}
+    "n_estimators": [50, 100, 200],
+    "max_depth": [None, 10, 20],
+    "max_features": ["sqrt", "log2"]
+}  # 3 x 3 x 2 = 18 combinations
 
 # ---------- My grid search ----------
 results = []
